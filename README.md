@@ -1,2 +1,2 @@
 # project2
-this is my 2nd project in this repo
+this is my 2nd project in this repo..
